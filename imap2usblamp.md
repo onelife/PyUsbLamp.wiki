@@ -99,7 +99,7 @@ IMAP: Config file "C:\Users\USERNAME\.pyusblamp" saved.
 * delay: The time interval of changing color when fading. Set to 0 for nonfading.
 
 ## Show Configuration
-Following is the process to setup password. (`search` option is explained [here](##Email\ Notification).)
+Following is the process to setup password. (`search` option is explained [here](#email-notification).)
 
 ```
 d:\workspace>imap2usblamp -s
