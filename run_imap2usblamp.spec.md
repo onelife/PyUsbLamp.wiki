@@ -1,5 +1,5 @@
 # Description
-This is a PyInstaller specification file used to build stand-alone executable named [imap2usblamp.exe](imap2usblamp.exe) on Windows.
+This is a PyInstaller specification file used to build stand-alone executable named [imap2usblamp_x.xx.exe](imap2usblamp_x.xx.exe) on Windows.
 
 ## Install PyInstaller
 `pip install pyinstaller`
