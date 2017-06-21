@@ -9,8 +9,8 @@ This is a PyInstaller specification file used to build stand-alone executable na
 
 The output is at `dist/imap2usblamp.exe` on Windows.
 
-## PyInstaller Patch
-If got `NoBackendError` when running the executable, try the following patch of `pyi_rth_usb.py` (e.g. at `C:\Python27\Lib\site-packages\PyInstaller\loader\rthooks\pyi_rth_usb.py` on Windows).
+## PyInstaller Patch 
+If got `NoBackendError` when running the executable (e.g. built with Python v2.7.x and PyInstaller v3.2.1), try the following patch of `pyi_rth_usb.py` (e.g. at `C:\Python27\Lib\site-packages\PyInstaller\loader\rthooks\pyi_rth_usb.py` on Windows).
 ```
 if sys.platform == 'cygwin':
     libusb10._load_library = get_load_func('libusb10', ('cygusb-1.0', ))
