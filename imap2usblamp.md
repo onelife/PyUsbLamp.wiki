@@ -4,11 +4,11 @@
 ## Options
 * `-a` or `--add`
 
-  Add an IMAP setting to [config file](../.pyusblamp) then exit.
+  Add an IMAP setting to [config file](.pyusblamp) then exit.
 
 * `-s` or `--show`
 
-  Show all the IMAP settings in [config file](../.pyusblamp) then exit.
+  Show all the IMAP settings in [config file](.pyusblamp) then exit.
 
 * `-p` or `--port`
 
@@ -195,7 +195,7 @@ To start this program automatically, you may create a shortcut in folder `C:\Use
 * Target: `C:\Python27\pythonw.exe C:\Python27\Scripts\imap2usblamp-script.py`
 * Start in: `C:\Python27\Lib\site-packages\pyusblamp`
 
-The default behavior is to check if there is any unread email in the mailbox you selected (e.g."Inbox"). The default behavior can be changed by manually add `search` option in [config file](../.pyusblamp) as the examples below. If the checking returned yes, then the program operates the USB lamp (RGB LED) as you configured.
+The default behavior is to check if there is any unread email in the mailbox you selected (e.g."Inbox"). The default behavior can be changed by manually add `search` option in [config file](.pyusblamp) as the examples below. If the checking returned yes, then the program operates the USB lamp (RGB LED) as you configured.
 
 * `search = (UnSeen From "username@gmail.com")`
   To check if there is any unread email from address "username@gmail.com" in the mailbox you selected.
