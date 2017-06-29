@@ -24,5 +24,5 @@ or
 ## Executable
 After installed, an [executable](imap2usblamp) will be at `C:\Python27\Scripts\imap2usblamp.exe` for example on Windows.
 
-There is also a pre-built Windows version executable (**[imap2usblamp_x.xx.exe](imap2usblamp_x.xx.exe)**) built by the following command.
+There is also a pre-built Windows version executable (**[imap2usblamp_x.xx.exe](../tree/master/dist)**) built by the following command.
 `pyinstaller run_imap2usblamp.spec`
