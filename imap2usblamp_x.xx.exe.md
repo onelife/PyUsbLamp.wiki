@@ -1,7 +1,7 @@
 # 简介
-**imap2usblamp_x.xx.exe** 是 IMAP 电邮提示程序 “imap2usblamp” 的 Windows 版本可执行文件。“x.xx” 是版本号，例如 “imap2usblamp_1.18.exe”。
+**[imap2usblamp_x.xx.exe](../tree/master/dist)** 是 IMAP 电邮提示程序 “imap2usblamp” 的 Windows 版本可执行文件。“x.xx” 是版本号，例如 “imap2usblamp_1.18.exe”。
 
-**imap2usblamp_x.xx.exe** 使用如下命令编译。“[run_imap2usblamp.spec](run_imap2usblamp.spec)” 为编译配置文件。
+**[imap2usblamp_x.xx.exe](../tree/master/dist)** 使用如下命令编译。“[run_imap2usblamp.spec](run_imap2usblamp.spec)” 为编译配置文件。
 
 `pyinstaller run_imap2usblamp.spec`
 
