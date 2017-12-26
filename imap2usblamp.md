@@ -35,7 +35,7 @@ d:\workspace>imap2usblamp -a
 
 Setup IMAP service.
 
-Please enter the following informations for IMAP_1.
+Please enter the following information for IMAP_1.
 Host: imap-mail.outlook.com
 Mailbox: Inbox
 Username: your_username@hotmail.com
@@ -68,7 +68,7 @@ d:\workspace>imap2usblamp -a
 
 Setup IMAP service.
 
-Please enter the following informations for IMAP_2.
+Please enter the following information for IMAP_2.
 Host: imap.gmail.com
 Mailbox: Inbox
 Username: your_username@gmail.com
@@ -164,6 +164,25 @@ IMAP_1: Working
 
 Command: exit
 
+```
+
+If the following error occurred, please try if you can "ping" the server successfully.
+
+```
+Command: password
+IMAP_?: 1
+Password: 
+
+IMAP_1 Error: [Errno -2] Name or service not known!
+```
+
+If got response from "ping", please use IP instead of URL as the host address. (E.g. replace "imap-mail.outlook.com" with "40.100.17.194" in config file, "C:\Users\USERNAME\.pyusblamp".)
+
+```
+d:\workspace> ping imap-mail.outlook.com
+PING outlook-apaccentral.office365.com (40.100.17.194) 56(84) bytes of data.
+64 bytes from 40.100.17.194: icmp_seq=1 ttl=237 time=80.6 ms
+...
 ```
 
 ## Stop 
